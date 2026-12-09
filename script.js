@@ -42,7 +42,22 @@ form.addEventListener("submit", async function(event) {
             })
         });
 
-        const result = await response.json();
+        const responseText = await response.text();
+
+let result;
+
+try {
+    result = JSON.parse(responseText);
+} catch {
+    throw new Error(
+        "Сервер вернул пустой или некорректный ответ: " +
+        responseText.slice(0, 200)
+    );
+}
+
+if (!response.ok) {
+    throw new Error(result.message || "Ошибка сервера");
+}
 
         if (!response.ok) {
             throw new Error(result.message || "Ошибка отправки");
@@ -58,7 +73,7 @@ form.addEventListener("submit", async function(event) {
         error.message || "Неизвестная ошибка отправки";
 
     console.error("Ошибка заявки:", error);
-    
+
     } finally {
         submitButton.disabled = false;
         submitButton.textContent = "Отправить заявку ↗";
