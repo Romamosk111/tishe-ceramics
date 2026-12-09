@@ -1,14 +1,14 @@
 
 import os
 import requests
-from flask import Flask, request, jsonify
-from flask_cors import CORS
+from flask import Flask, request, jsonify, send_from_directory
 from dotenv import load_dotenv
 
 load_dotenv()
 
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+
 app = Flask(__name__)
-CORS(app)
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 CHAT_ID = os.getenv("CHAT_ID")
@@ -16,12 +16,22 @@ CHAT_ID = os.getenv("CHAT_ID")
 
 @app.route("/")
 def home():
-    return "TISHE SERVER IS RUNNING!"
+    return send_from_directory(BASE_DIR, "index.html")
+
+
+@app.route("/style.css")
+def styles():
+    return send_from_directory(BASE_DIR, "style.css")
+
+
+@app.route("/script.js")
+def scripts():
+    return send_from_directory(BASE_DIR, "script.js")
 
 
 @app.route("/booking", methods=["POST"])
 def booking():
-    data = request.get_json()
+    data = request.get_json(silent=True)
 
     if not data:
         return jsonify({
@@ -48,7 +58,7 @@ def booking():
 
     try:
         if not BOT_TOKEN or not CHAT_ID:
-            raise ValueError("Не заполнены BOT_TOKEN или CHAT_ID в .env")
+            raise ValueError("Не заданы BOT_TOKEN или CHAT_ID")
 
         response = requests.post(
             f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage",
@@ -64,15 +74,13 @@ def booking():
         if not response.json().get("ok"):
             raise ValueError("Telegram не подтвердил отправку")
 
-        print("Заявка успешно отправлена в Telegram!")
-
         return jsonify({
             "success": True,
             "message": "Заявка успешно отправлена!"
         })
 
     except Exception:
-        app.logger.exception("Ошибка отправки заявки в Telegram")
+        app.logger.exception("Ошибка отправки заявки")
 
         return jsonify({
             "success": False,
@@ -81,4 +89,4 @@ def booking():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    app.run(debug=False, port=5000)
