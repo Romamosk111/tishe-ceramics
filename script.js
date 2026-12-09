@@ -53,12 +53,12 @@ form.addEventListener("submit", async function(event) {
 
         form.reset();
 
-    } catch (error) {
-        message.textContent =
-            "Не удалось отправить заявку. Проверь сервер.";
+   } catch (error) {
+    message.textContent =
+        error.message || "Неизвестная ошибка отправки";
 
-        console.error(error);
-
+    console.error("Ошибка заявки:", error);
+    
     } finally {
         submitButton.disabled = false;
         submitButton.textContent = "Отправить заявку ↗";
