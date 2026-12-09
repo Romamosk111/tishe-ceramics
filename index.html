@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ТИШЕ — уютная студия керамики. Гончарные мастер-классы и творчество в Новосибирске.">
+
+    <title>ТИШЕ — Студия керамики</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">ТИШЕ<span>.</span></a>
+
+    <nav class="navigation">
+        <a href="#about">О студии</a>
+        <a href="#classes">Мастер-классы</a>
+        <a href="#gallery">Галерея</a>
+    </nav>
+<button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+    ☰
+</button>
+    <a href="#booking" class="header-button">Записаться</a>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">СТУДИЯ КЕРАМИКИ · НОВОСИБИРСК</p>
+
+            <h1>
+                Искусство<br>
+                быть <span>в моменте.</span>
+            </h1>
+
+            <p class="hero-description">
+                Создавай своими руками.<br>
+                Открывай новые ощущения.<br>
+                Находи красоту в простых вещах.
+            </p>
+
+            <a href="#classes" class="main-button">
+                Выбрать мастер-класс ↗
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1200"
+                 alt="Керамические изделия">
+            <div class="image-label">
+                <span>01 / 04</span>
+                <span>Создано с любовью</span>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>МЕСТО ДЛЯ ТВОРЧЕСТВА</span>
+            <span>НОВОСИБИРСК</span>
+        </div>
+    </section>
+
+    <section class="intro" id="about">
+        <p>НАША ФИЛОСОФИЯ</p>
+        <h2>
+            Иногда самое прекрасное —
+            это просто <span>замедлиться.</span>
+        </h2>
+        <p class="intro-description">
+            ТИШЕ — пространство, где можно отвлечься
+            от повседневной суеты и создать что-то своё.
+        </p>
+    </section>
+
+    <section class="classes" id="classes">
+        <p>ПОПРОБУЙ СЕБЯ</p>
+        <h2>Наши мастер-классы</h2>
+
+        <div class="class-grid">
+
+            <article class="class-card">
+                <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1000"
+     alt="Гончарный круг">
+                <h3>Гончарный круг</h3>
+                <p>Создай свою первую керамическую чашку.</p>
+                <span>от 2 500 ₽</span>
+                <button class="book-button" data-class="Гончарный круг">
+                    Записаться ↗
+                </button>
+            </article>
+
+            <article class="class-card">
+                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800"
+                     alt="Ручная лепка">
+                <h3>Ручная лепка</h3>
+                <p>Создавай уникальные предметы своими руками.</p>
+                <span>от 2 000 ₽</span>
+                <button class="book-button" data-class="Ручная лепка">
+                    Записаться ↗
+                </button>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <p>ВДОХНОВЕНИЕ В ДЕТАЛЯХ</p>
+        <h2>Маленькие произведения искусства</h2>
+
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?w=800"
+                 alt="Керамика">
+            <img src="https://images.unsplash.com/photo-1576021182211-9ea8dced3690?w=800"
+                 alt="Посуда ручной работы">
+            <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=800"
+                 alt="Керамические изделия">
+        </div>
+    </section>
+
+    <section class="booking" id="booking">
+        <p>ТВОЁ ВРЕМЯ ДЛЯ ТВОРЧЕСТВА</p>
+        <h2>Создадим что-то прекрасное?</h2>
+        <p>Оставь заявку, и мы свяжемся с тобой.</p>
+
+        <form id="booking-form">
+            <input type="text" id="client-name"
+                   placeholder="Твоё имя" required>
+
+            <input type="tel" id="client-phone"
+                   placeholder="Номер телефона" required>
+
+            <select id="client-class" required>
+                <option value="">Выбери мастер-класс</option>
+                <option value="Гончарный круг">Гончарный круг</option>
+                <option value="Ручная лепка">Ручная лепка</option>
+            </select>
+
+            <button type="submit">Отправить заявку ↗</button>
+        </form>
+
+        <p id="form-message"></p>
+    </section>
+
+</main>
+
+<footer>
+    <span class="logo">ТИШЕ.</span>
+    <span>© 2026 · Студия керамики</span>
+    <span>Создано с любовью</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
