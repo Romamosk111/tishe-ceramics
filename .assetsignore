@@ -1,0 +1,9 @@
+
+_worker.js
+wrangler.jsonc
+.assetsignore
+.gitignore
+.git/**
+.vscode/**
+backend/**
+start.bat

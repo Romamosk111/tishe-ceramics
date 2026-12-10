@@ -1,4 +1,8 @@
-const API_URL = "http://127.0.0.1:5000/booking";
+const API_BASE = ["localhost", "127.0.0.1"].includes(location.hostname)
+    ? "http://127.0.0.1:5000"
+    : "";
+
+const API_URL = `${API_BASE}/booking`;
 
 // ЭЛЕМЕНТЫ ФОРМЫ
 
@@ -346,7 +350,7 @@ orderForm.addEventListener("submit", async event => {
     orderMessage.textContent = "";
 
     try {
-        const response = await fetch("http://127.0.0.1:5000/shop-order", {
+        const response = await fetch(`${API_BASE}/shop-order`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
