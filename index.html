@@ -4,154 +4,1004 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ТИШЕ — уютная студия керамики. Гончарные мастер-классы и творчество в Новосибирске.">
 
-    <title>ТИШЕ — Студия керамики</title>
+    <meta name="description" content="ТИШЕ — пространство керамики в Новосибирске. Авторская посуда, изделия ручной работы и творческие мастер-классы.">
+
+    <meta name="theme-color" content="#f2e9dd">
+
+    <title>ТИШЕ — керамическая студия и магазин</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+<!-- HEADER -->
+
 <header class="header">
+
     <a href="#" class="logo">ТИШЕ<span>.</span></a>
 
     <nav class="navigation">
         <a href="#about">О студии</a>
         <a href="#classes">Мастер-классы</a>
+        <a href="#shop">Магазин</a>
         <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакты</a>
     </nav>
-<button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
-    ☰
-</button>
-    <a href="#booking" class="header-button">Записаться</a>
+
+    <button class="menu-toggle"
+            aria-label="Открыть меню"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <a href="#booking" class="header-button">
+        Записаться ↗
+    </a>
+
 </header>
 
 <main>
 
-    <section class="hero">
-        <div class="hero-content">
-            <p class="eyebrow">СТУДИЯ КЕРАМИКИ · НОВОСИБИРСК</p>
+<!-- HERO -->
 
-            <h1>
-                Искусство<br>
-                быть <span>в моменте.</span>
-            </h1>
+<section class="hero">
 
-            <p class="hero-description">
-                Создавай своими руками.<br>
-                Открывай новые ощущения.<br>
-                Находи красоту в простых вещах.
-            </p>
+    <div class="hero-content">
 
+        <p class="eyebrow">
+            СТУДИЯ КЕРАМИКИ · НОВОСИБИРСК
+        </p>
+
+        <h1>
+            Искусство<br>
+            быть <span>в моменте.</span>
+        </h1>
+
+        <p class="hero-description">
+            Создавай своими руками.<br>
+            Открывай новые ощущения.<br>
+            Находи красоту в простых вещах.
+        </p>
+
+        <div class="hero-actions">
             <a href="#classes" class="main-button">
                 Выбрать мастер-класс ↗
             </a>
+
+            <a href="#shop" class="secondary-button">
+                Смотреть коллекцию
+            </a>
         </div>
 
-        <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1200"
-                 alt="Керамические изделия">
-            <div class="image-label">
-                <span>01 / 04</span>
-                <span>Создано с любовью</span>
+        <div class="hero-note">
+            <span>✳</span>
+            Пространство творчества, уюта и вдохновения
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1200"
+            alt="Авторская керамика в студии ТИШЕ"
+        >
+
+        <div class="image-label">
+            <span>01 / 04</span>
+            <span>Создано с любовью</span>
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>МЕСТО ДЛЯ ТВОРЧЕСТВА</span>
+        <span>НОВОСИБИРСК</span>
+        <span>HANDMADE WITH LOVE</span>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="intro" id="about">
+
+    <p>НАША ФИЛОСОФИЯ</p>
+
+    <h2>
+        Иногда самое прекрасное —
+        это просто <span>замедлиться.</span>
+    </h2>
+
+    <p class="intro-description">
+        ТИШЕ — пространство, где можно отвлечься
+        от повседневной суеты, почувствовать материал
+        в своих руках и создать что-то по-настоящему своё.
+    </p>
+
+    <a href="#gallery" class="text-link">
+        Познакомиться с нашей атмосферой ↗
+    </a>
+
+</section>
+
+<!-- BENEFITS -->
+
+<section class="benefits">
+
+    <div class="benefit-item">
+        <span class="benefit-number">01</span>
+        <h3>С любовью к деталям</h3>
+        <p>Каждое изделие создаётся вручную с вниманием к форме и фактуре.</p>
+    </div>
+
+    <div class="benefit-item">
+        <span class="benefit-number">02</span>
+        <h3>Для каждого</h3>
+        <p>Не нужен опыт. Мы поможем даже тем, кто впервые работает с глиной.</p>
+    </div>
+
+    <div class="benefit-item">
+        <span class="benefit-number">03</span>
+        <h3>Тёплая атмосфера</h3>
+        <p>Уютное пространство, где можно творить, общаться и отдыхать.</p>
+    </div>
+
+</section>
+
+<!-- CLASSES -->
+
+<section class="classes" id="classes">
+
+    <p>ПОПРОБУЙ СЕБЯ</p>
+
+    <h2>Время создать что-то своё</h2>
+
+    <div class="section-description">
+        Выбирай занятие по настроению.
+        Мы подготовим материалы и поможем на каждом этапе.
+    </div>
+
+    <div class="class-grid">
+
+        <article class="class-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1000"
+                alt="Занятие на гончарном круге"
+            >
+
+            <div class="class-card-content">
+
+                <span class="card-category">ПОПУЛЯРНОЕ</span>
+
+                <h3>Гончарный круг</h3>
+
+                <p>
+                    Почувствуй глину в руках и создай
+                    собственную чашку или небольшую вазу.
+                </p>
+
+                <div class="class-meta">
+                    <span>◷ 2 часа</span>
+                    <span>Для новичков</span>
+                </div>
+
+                <span class="class-price">от 2 500 ₽</span>
+
+                <button class="book-button"
+                        data-class="Гончарный круг">
+                    Записаться ↗
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="class-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=1000"
+                alt="Ручная лепка из глины"
+            >
+
+            <div class="class-card-content">
+
+                <span class="card-category">ТВОРЧЕСТВО</span>
+
+                <h3>Ручная лепка</h3>
+
+                <p>
+                    Создай тарелку, подсвечник или
+                    необычный предмет интерьера без круга.
+                </p>
+
+                <div class="class-meta">
+                    <span>◷ 1,5 часа</span>
+                    <span>Для новичков</span>
+                </div>
+
+                <span class="class-price">от 2 000 ₽</span>
+
+                <button class="book-button"
+                        data-class="Ручная лепка">
+                    Записаться ↗
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="class-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?w=1000"
+                alt="Совместное творческое занятие"
+            >
+
+            <div class="class-card-content">
+
+                <span class="card-category">ВМЕСТЕ</span>
+
+                <h3>Керамика для двоих</h3>
+
+                <p>
+                    Проведите время вместе и создайте
+                    две особенные вещи на память.
+                </p>
+
+                <div class="class-meta">
+                    <span>◷ 2,5 часа</span>
+                    <span>2 участника</span>
+                </div>
+
+                <span class="class-price">от 4 500 ₽</span>
+
+                <button class="book-button"
+                        data-class="Керамика для двоих">
+                    Записаться ↗
+                </button>
+
+            </div>
+
+        </article>
+
+        <article class="class-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1576021182211-9ea8dced3690?w=1000"
+                alt="Индивидуальная работа с керамикой"
+            >
+
+            <div class="class-card-content">
+
+                <span class="card-category">ИНДИВИДУАЛЬНО</span>
+
+                <h3>Индивидуальное занятие</h3>
+
+                <p>
+                    Персональное внимание мастера,
+                    свободный выбор изделия и темпа работы.
+                </p>
+
+                <div class="class-meta">
+                    <span>◷ 2 часа</span>
+                    <span>Один на один с мастером</span>
+                </div>
+
+                <span class="class-price">от 3 500 ₽</span>
+
+                <button class="book-button"
+                        data-class="Индивидуальное занятие">
+                    Записаться ↗
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- SHOP -->
+
+
+<!-- SHOP -->
+
+
+<!-- SHOP -->
+<section class="shop" id="shop">
+
+    <div class="shop-heading">
+        <div>
+            <p>КОЛЛЕКЦИЯ ТИШЕ</p>
+            <h2>Вещи с характером</h2>
+            <span>Предметы, которые делают обычные моменты особенными.</span>
+        </div>
+
+        <button class="cart-indicator" id="open-cart" type="button">
+            <span>♡</span>
+            <span>Корзина</span>
+            <span class="cart-count" id="cart-count">0</span>
+        </button>
+    </div>
+
+    <div class="shop-categories">
+        <button class="category-button active" data-category="all">Всё</button>
+        <button class="category-button" data-category="cups">Чашки</button>
+        <button class="category-button" data-category="plates">Тарелки</button>
+        <button class="category-button" data-category="vases">Вазы</button>
+        <button class="category-button" data-category="interior">Интерьер</button>
+    </div>
+
+    <div class="product-grid">
+
+        <article class="product-card" data-category="cups">
+            <div class="product-image">
+                <img src="https://clan.studio/cdn/shop/files/01_Coffee_Mug_-_Linen_Beige_1.jpg?v=1758020562&width=1946" alt="Чашка Утро">
+                <span class="product-tag">БЕСТСЕЛЛЕР</span>
+            </div>
+            <div class="product-info">
+                <h3>Чашка «Утро»</h3>
+                <p>Минималистичная форма и приятная фактура.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Молочный</option>
+                    <option>Песочный</option>
+                    <option>Терракотовый</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>250 мл</option>
+                    <option>350 мл</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>1 800 ₽</strong>
+                    <button class="add-to-cart" data-product="Чашка «Утро»" data-price="1800">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="cups">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=900" alt="Чашка Облако">
+            </div>
+            <div class="product-info">
+                <h3>Чашка «Облако»</h3>
+                <p>Мягкие линии и необычная форма.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Белый</option>
+                    <option>Бежевый</option>
+                    <option>Серый</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>200 мл</option>
+                    <option>300 мл</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>2 000 ₽</strong>
+                    <button class="add-to-cart" data-product="Чашка «Облако»" data-price="2000">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="cups">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?w=900" alt="Чашка Земля">
+            </div>
+            <div class="product-info">
+                <h3>Чашка «Земля»</h3>
+                <p>Фактурная керамика в природных оттенках.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Коричневый</option>
+                    <option>Песочный</option>
+                    <option>Молочный</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>250 мл</option>
+                    <option>400 мл</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>1 900 ₽</strong>
+                    <button class="add-to-cart" data-product="Чашка «Земля»" data-price="1900">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="plates">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?w=900" alt="Тарелка Земля">
+            </div>
+            <div class="product-info">
+                <h3>Тарелка «Земля»</h3>
+                <p>Органичная форма для красивой сервировки.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Песочный</option>
+                    <option>Молочный</option>
+                    <option>Терракотовый</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>18 см</option>
+                    <option>24 см</option>
+                    <option>28 см</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>2 100 ₽</strong>
+                    <button class="add-to-cart" data-product="Тарелка «Земля»" data-price="2100">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="plates">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=900" alt="Тарелка Луна">
+            </div>
+            <div class="product-info">
+                <h3>Тарелка «Луна»</h3>
+                <p>Лаконичная посуда с выразительным силуэтом.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Белый</option>
+                    <option>Серый</option>
+                    <option>Песочный</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>20 см</option>
+                    <option>26 см</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>2 400 ₽</strong>
+                    <button class="add-to-cart" data-product="Тарелка «Луна»" data-price="2400">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="vases">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=900" alt="Ваза Тишина">
+            </div>
+            <div class="product-info">
+                <h3>Ваза «Тишина»</h3>
+                <p>Акцентный предмет для уютного интерьера.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Молочный</option>
+                    <option>Песочный</option>
+                    <option>Коричневый</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>Малая</option>
+                    <option>Средняя</option>
+                    <option>Большая</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>3 200 ₽</strong>
+                    <button class="add-to-cart" data-product="Ваза «Тишина»" data-price="3200">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="vases">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=900" alt="Ваза Форма">
+            </div>
+            <div class="product-info">
+                <h3>Ваза «Форма»</h3>
+                <p>Скульптурная форма для сухоцветов.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Терракотовый</option>
+                    <option>Молочный</option>
+                    <option>Песочный</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>Малая</option>
+                    <option>Большая</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>3 600 ₽</strong>
+                    <button class="add-to-cart" data-product="Ваза «Форма»" data-price="3600">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="interior">
+            <div class="product-image">
+                <img src="https://rugandweave.com/cdn/shop/files/image_758d18e4-09a3-4085-b277-4a7f034f2e43.jpg?v=1761580539" alt="Подсвечник Вечер">
+                <span class="product-tag">НОВИНКА</span>
+            </div>
+            <div class="product-info">
+                <h3>Подсвечник «Вечер»</h3>
+                <p>Мягкий свет и уют в каждой детали.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Молочный</option>
+                    <option>Песочный</option>
+                    <option>Коричневый</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>Стандартный</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>1 500 ₽</strong>
+                    <button class="add-to-cart" data-product="Подсвечник «Вечер»" data-price="1500">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="interior">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=900" alt="Подставка Капля">
+            </div>
+            <div class="product-info">
+                <h3>Подставка «Капля»</h3>
+                <p>Небольшая деталь для любимых мелочей.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Белый</option>
+                    <option>Песочный</option>
+                    <option>Терракотовый</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>Стандартный</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>1 200 ₽</strong>
+                    <button class="add-to-cart" data-product="Подставка «Капля»" data-price="1200">+</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="interior">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=900" alt="Чаша Берег">
+            </div>
+            <div class="product-info">
+                <h3>Чаша «Берег»</h3>
+                <p>Универсальный предмет для дома.</p>
+                <label>Цвет</label>
+                <select class="product-color">
+                    <option>Молочный</option>
+                    <option>Серый</option>
+                    <option>Песочный</option>
+                </select>
+                <label>Размер</label>
+                <select class="product-size">
+                    <option>Малая</option>
+                    <option>Большая</option>
+                </select>
+                <div class="product-bottom">
+                    <strong>2 700 ₽</strong>
+                    <button class="add-to-cart" data-product="Чаша «Берег»" data-price="2700">+</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="shop-footer">
+        <span>Каждое изделие создаётся вручную.</span>
+        <a href="#contacts">Узнать о заказе ↗</a>
+    </div>
+
+</section>
+
+<!-- CART MODAL -->
+<div class="cart-overlay" id="cart-overlay">
+    <div class="cart-modal">
+        <button class="cart-close" id="close-cart" type="button">×</button>
+
+        <p class="cart-eyebrow">КОЛЛЕКЦИЯ ТИШЕ</p>
+        <h2>Твоя корзина</h2>
+
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart">Пока здесь ничего нет.</p>
+        </div>
+
+        <div class="cart-total">
+            <span>Итого</span>
+            <strong id="cart-total">0 ₽</strong>
+        </div>
+
+        <form id="shop-order-form">
+            <h3>Оформление заказа</h3>
+
+            <label for="order-name">Твоё имя</label>
+            <input id="order-name" type="text" placeholder="Как тебя зовут?" required>
+
+            <label for="order-phone">Номер телефона</label>
+            <input id="order-phone" type="tel" placeholder="+7 (___) ___-__-__" required>
+
+            <label for="order-delivery">Способ получения</label>
+            <select id="order-delivery" required>
+                <option value="">Выбери способ получения</option>
+                <option value="Самовывоз">Самовывоз</option>
+                <option value="Доставка">Доставка</option>
+            </select>
+
+            <button type="submit" class="checkout-button">Оформить заказ ↗</button>
+            <p id="shop-order-message"></p>
+        </form>
+    </div>
+</div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+
+    <div class="process-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1100"
+            alt="Создание керамики вручную"
+        >
+
+    </div>
+
+    <div class="process-content">
+
+        <p>ОТ ГЛИНЫ ДО ТВОЕГО ДОМА</p>
+
+        <h2>
+            У каждой вещи
+            есть <span>своя история.</span>
+        </h2>
+
+        <p>
+            Мы верим, что красота рождается в процессе.
+            Поэтому не торопимся, ценим ручную работу
+            и оставляем место для маленьких несовершенств.
+        </p>
+
+        <div class="process-step">
+            <span>01</span>
+            <div>
+                <h3>Форма</h3>
+                <p>Создаём изделие вручную или на гончарном круге.</p>
             </div>
         </div>
 
-        <div class="hero-bottom">
-            <span>МЕСТО ДЛЯ ТВОРЧЕСТВА</span>
-            <span>НОВОСИБИРСК</span>
+        <div class="process-step">
+            <span>02</span>
+            <div>
+                <h3>Детали</h3>
+                <p>Добавляем фактуру, декор и индивидуальный характер.</p>
+            </div>
         </div>
-    </section>
 
-    <section class="intro" id="about">
-        <p>НАША ФИЛОСОФИЯ</p>
-        <h2>
-            Иногда самое прекрасное —
-            это просто <span>замедлиться.</span>
-        </h2>
-        <p class="intro-description">
-            ТИШЕ — пространство, где можно отвлечься
-            от повседневной суеты и создать что-то своё.
+        <div class="process-step">
+            <span>03</span>
+            <div>
+                <h3>Обжиг</h3>
+                <p>Подготавливаем изделие к финальному результату.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+    <p>ВДОХНОВЕНИЕ В ДЕТАЛЯХ</p>
+
+    <h2>Маленькие произведения искусства</h2>
+
+    <div class="gallery-grid">
+
+        <img
+            src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?w=900"
+            alt="Авторская керамика"
+        >
+
+        <img
+            src="https://images.unsplash.com/photo-1576021182211-9ea8dced3690?w=900"
+            alt="Посуда ручной работы"
+        >
+
+        <img
+            src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=900"
+            alt="Керамические изделия"
+        >
+
+    </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews">
+
+    <p>ТЁПЛЫЕ СЛОВА</p>
+
+    <h2>Впечатления наших гостей</h2>
+
+    <div class="review-grid">
+
+        <article class="review-card">
+
+            <div class="review-stars">★★★★★</div>
+
+            <p>
+                «Пришла совершенно без опыта, а ушла
+                с собственной чашкой и огромным желанием
+                вернуться. Очень уютное место!»
+            </p>
+
+            <span>Анастасия · Гончарный круг</span>
+
+        </article>
+
+        <article class="review-card">
+
+            <div class="review-stars">★★★★★</div>
+
+            <p>
+                «Провели здесь свидание. Получилось
+                необычно, весело и очень душевно.
+                Теперь хотим прийти ещё раз».
+            </p>
+
+            <span>Алина и Максим · Керамика для двоих</span>
+
+        </article>
+
+        <article class="review-card">
+
+            <div class="review-stars">★★★★★</div>
+
+            <p>
+                «Понравилось абсолютно всё: атмосфера,
+                внимательный мастер и возможность
+                сделать что-то своими руками».
+            </p>
+
+            <span>Екатерина · Ручная лепка</span>
+
+        </article>
+
+    </div>
+
+    <p class="review-disclaimer">
+        Демонстрационные отзывы для портфолио.
+    </p>
+
+</section>
+
+<!-- BOOKING -->
+
+<section class="booking" id="booking">
+
+    <p>ТВОЁ ВРЕМЯ ДЛЯ ТВОРЧЕСТВА</p>
+
+    <h2>Создадим что-то прекрасное?</h2>
+
+    <p class="booking-description">
+        Выбери занятие и оставь заявку.
+        Мы свяжемся с тобой и обсудим детали.
+    </p>
+
+    <form id="booking-form">
+
+        <label for="client-name">Как тебя зовут?</label>
+
+        <input
+            type="text"
+            id="client-name"
+            name="name"
+            placeholder="Твоё имя"
+            required
+        >
+
+        <label for="client-phone">Номер телефона</label>
+
+        <input
+            type="tel"
+            id="client-phone"
+            name="phone"
+            placeholder="+7 (___) ___-__-__"
+            required
+        >
+
+        <label for="client-class">Выбери занятие</label>
+
+        <select id="client-class" name="selectedClass" required>
+
+            <option value="">Выбери мастер-класс</option>
+
+            <option value="Гончарный круг">
+                Гончарный круг — от 2 500 ₽
+            </option>
+
+            <option value="Ручная лепка">
+                Ручная лепка — от 2 000 ₽
+            </option>
+
+            <option value="Керамика для двоих">
+                Керамика для двоих — от 4 500 ₽
+            </option>
+
+            <option value="Индивидуальное занятие">
+                Индивидуальное занятие — от 3 500 ₽
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Отправить заявку ↗
+        </button>
+
+        <p class="form-privacy">
+            Нажимая кнопку, ты соглашаешься на обработку
+            предоставленных контактных данных.
         </p>
-    </section>
 
-    <section class="classes" id="classes">
-        <p>ПОПРОБУЙ СЕБЯ</p>
-        <h2>Наши мастер-классы</h2>
+    </form>
 
-        <div class="class-grid">
+    <p id="form-message"></p>
 
-            <article class="class-card">
-                <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=1000"
-     alt="Гончарный круг">
-                <h3>Гончарный круг</h3>
-                <p>Создай свою первую керамическую чашку.</p>
-                <span>от 2 500 ₽</span>
-                <button class="book-button" data-class="Гончарный круг">
-                    Записаться ↗
-                </button>
-            </article>
+</section>
 
-            <article class="class-card">
-                <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800"
-                     alt="Ручная лепка">
-                <h3>Ручная лепка</h3>
-                <p>Создавай уникальные предметы своими руками.</p>
-                <span>от 2 000 ₽</span>
-                <button class="book-button" data-class="Ручная лепка">
-                    Записаться ↗
-                </button>
-            </article>
+<!-- FAQ -->
 
+<section class="faq">
+
+    <p>ЕСТЬ ВОПРОСЫ?</p>
+
+    <h2>Рассказываем подробнее</h2>
+
+    <div class="faq-list">
+
+        <details>
+            <summary>Нужен ли опыт для мастер-класса?</summary>
+            <p>
+                Нет! Наши занятия подходят для новичков.
+                Мастер поможет разобраться со всеми этапами.
+            </p>
+        </details>
+
+        <details>
+            <summary>Когда можно забрать готовое изделие?</summary>
+            <p>
+                Изделию требуется время на сушку, обжиг
+                и обработку. Точный срок мы сообщим после занятия.
+            </p>
+        </details>
+
+        <details>
+            <summary>Можно ли прийти вдвоём или компанией?</summary>
+            <p>
+                Конечно! У нас предусмотрены парные занятия
+                и возможность обсудить групповое посещение.
+            </p>
+        </details>
+
+        <details>
+            <summary>Можно ли приобрести сертификат?</summary>
+            <p>
+                Да, можно оформить подарочный сертификат
+                на посещение мастер-класса.
+            </p>
+        </details>
+
+        <details>
+            <summary>Нужно ли приносить свои материалы?</summary>
+            <p>
+                Нет. Всё необходимое для занятия
+                мы подготовим заранее.
+            </p>
+        </details>
+
+    </div>
+
+</section>
+
+<!-- CONTACTS -->
+
+<section class="contacts" id="contacts">
+
+    <div class="contacts-content">
+
+        <p>БУДЕМ РАДЫ ЗНАКОМСТВУ</p>
+
+        <h2>
+            Найди своё
+            место <span>тишины.</span>
+        </h2>
+
+        <p class="contacts-description">
+            Приходи создавать, вдохновляться
+            и проводить время с удовольствием.
+        </p>
+
+        <div class="contact-detail">
+            <span>ГОРОД</span>
+            <strong>Новосибирск</strong>
         </div>
-    </section>
 
-    <section class="gallery" id="gallery">
-        <p>ВДОХНОВЕНИЕ В ДЕТАЛЯХ</p>
-        <h2>Маленькие произведения искусства</h2>
-
-        <div class="gallery-grid">
-            <img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?w=800"
-                 alt="Керамика">
-            <img src="https://images.unsplash.com/photo-1576021182211-9ea8dced3690?w=800"
-                 alt="Посуда ручной работы">
-            <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=800"
-                 alt="Керамические изделия">
+        <div class="contact-detail">
+            <span>ФОРМАТ</span>
+            <strong>Керамическая студия и магазин</strong>
         </div>
-    </section>
 
-    <section class="booking" id="booking">
-        <p>ТВОЁ ВРЕМЯ ДЛЯ ТВОРЧЕСТВА</p>
-        <h2>Создадим что-то прекрасное?</h2>
-        <p>Оставь заявку, и мы свяжемся с тобой.</p>
+        <a href="#booking" class="main-button">
+            Записаться на занятие ↗
+        </a>
 
-        <form id="booking-form">
-            <input type="text" id="client-name"
-                   placeholder="Твоё имя" required>
+    </div>
 
-            <input type="tel" id="client-phone"
-                   placeholder="Номер телефона" required>
+    <div class="contacts-image">
 
-            <select id="client-class" required>
-                <option value="">Выбери мастер-класс</option>
-                <option value="Гончарный круг">Гончарный круг</option>
-                <option value="Ручная лепка">Ручная лепка</option>
-            </select>
+        <img
+            src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=1100"
+            alt="Атмосфера керамической студии"
+        >
 
-            <button type="submit">Отправить заявку ↗</button>
-        </form>
+    </div>
 
-        <p id="form-message"></p>
-    </section>
+</section>
 
 </main>
 
-<footer>
-    <span class="logo">ТИШЕ.</span>
-    <span>© 2026 · Студия керамики</span>
-    <span>Создано с любовью</span>
+<!-- FOOTER -->
+
+<footer class="footer" id="footer">
+
+    <div class="footer-top">
+
+        <div>
+            <a href="#" class="logo">ТИШЕ<span>.</span></a>
+
+            <p>
+                Тепло, которое создаётся руками.
+            </p>
+        </div>
+
+        <div class="footer-navigation">
+
+            <a href="#about">О студии</a>
+            <a href="#classes">Мастер-классы</a>
+            <a href="#shop">Магазин</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>© 2026 ТИШЕ · Концепция для портфолио</span>
+
+        <a href="#">Наверх ↑</a>
+
+    </div>
+
 </footer>
 
 <script src="script.js"></script>
+
 </body>
 </html>
